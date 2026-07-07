@@ -1,0 +1,16 @@
+<?php
+
+/**
+ * Ends the current user session.
+ * 
+ * Logs the user out of the platform and redirects
+ * them to the homepage.
+ */
+
+declare(strict_types=1);
+
+require_once(__DIR__ . '/../utils/session.php');
+$session = new Session();
+$session->logout();
+header('Location: /../pages/index.php');
+?>

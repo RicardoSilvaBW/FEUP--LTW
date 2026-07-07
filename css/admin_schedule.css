@@ -1,0 +1,334 @@
+.admin-schedule {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 1rem 0.5rem;
+}
+
+section.page-header {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.header-content {
+    flex: 1;
+}
+
+.header-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--primary, #2c6153);
+    text-decoration: none;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.back-link:hover {
+    color: var(--accent, #44ab90);
+}
+
+.page-header h1 {
+    margin: 0 0 0.5rem 0;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1.5rem;
+}
+
+.page-header p {
+    margin: 0;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.schedule-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.stat-card {
+    background: white;
+    border-radius: 8px;
+    padding: 1rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0.5rem;
+}
+
+.stat-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    color: white;
+    background: var(--accent, #44ab90);
+}
+
+.stat-info h3 {
+    margin: 0;
+    font-size: 1.5rem;
+    color: var(--primary, #2c6153);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.02em;
+    white-space: nowrap;
+}
+
+.stat-info p {
+    margin: 0;
+    font-size: 0.85rem;
+    color: #666;
+}
+
+.schedule-grid-section {
+    background: white;
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    margin-bottom: 2rem;
+}
+
+.schedule-grid-section h2 {
+    margin: 0 0 1.5rem 0;
+    color: var(--primary, #2c6153);
+    font-size: 1.2rem;
+}
+
+.schedule-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+.day-column {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.day-header {
+    margin: 0;
+    padding: 0.75rem 1rem;
+    background: var(--primary, #2c6153);
+    color: white;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    text-align: center;
+}
+
+.no-sessions {
+    text-align: center;
+    padding: 2rem;
+    color: #999;
+    font-style: italic;
+}
+
+.session-card {
+    background: #f9f9f9;
+    border-radius: 6px;
+    padding: 1rem;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.session-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.session-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+.session-time {
+    font-weight: 600;
+    color: #555;
+    font-size: 0.9rem;
+}
+
+.class-badge {
+    display: inline-block;
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: white;
+    text-shadow: 0 1px 2px rgba(0,0,0,0.2);
+}
+
+.session-card h4 {
+    margin: 0 0 0.75rem 0;
+    color: #333;
+    font-size: 1rem;
+}
+
+.trainer-name,
+.session-duration {
+    margin: 0.25rem 0;
+    color: #666;
+    font-size: 0.85rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.trainer-name i,
+.session-duration i {
+    color: var(--accent, #44ab90);
+}
+
+.session-actions {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 0.75rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid #e0e0e0;
+}
+
+.inline-form {
+    display: inline;
+}
+
+.btn-icon-small {
+    width: 28px;
+    height: 28px;
+    border-radius: 4px;
+    border: none;
+    background: var(--accent, #44ab90);
+    color: white;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.2s;
+    font-size: 0.8rem;
+}
+
+.btn-icon-small:hover {
+    background: var(--primary, #2c6153);
+}
+
+.btn-icon-small.btn-danger {
+    background: #dc3545;
+}
+
+.btn-icon-small.btn-danger:hover {
+    background: #c82333;
+}
+
+.legend-section {
+    background: white;
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.legend-section h3 {
+    margin: 0 0 1rem 0;
+    color: var(--primary, #2c6153);
+    font-size: 1.1rem;
+}
+
+.legend-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.legend-item span:last-child {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+@media (min-width: 768px) {
+    .admin-schedule {
+        padding: 2rem 1rem;
+    }
+
+    section.page-header {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 2rem;
+    }
+
+    .header-actions {
+        flex-direction: row;
+    }
+
+    section.page-header h1 {
+        font-size: 2rem;
+    }
+
+    section.page-header p {
+        font-size: 1rem;
+    }
+
+    .schedule-stats {
+        gap: 1.5rem;
+    }
+
+    .stat-card {
+        flex-direction: row;
+        text-align: left;
+        padding: 1.5rem;
+        gap: 1rem;
+    }
+
+    .stat-icon {
+        width: 60px;
+        height: 60px;
+        font-size: 1.5rem;
+    }
+
+    .stat-info h3 {
+        font-size: 2rem;
+    }
+
+    .stat-info p {
+        font-size: 0.9rem;
+    }
+
+    .schedule-grid-section h2 {
+        font-size: 1.4rem;
+    }
+
+    .schedule-grid {
+        grid-template-columns: repeat(5, 1fr);
+    }
+
+    .legend-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (min-width: 1400px) {
+    .legend-grid {
+        grid-template-columns: repeat(5, 1fr);
+    }
+}

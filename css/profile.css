@@ -1,0 +1,153 @@
+@import url("https://fonts.googleapis.com/css2?family=Imperial+Script&family=Oswald:wght@200..700&family=Ruda:wght@400..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@600&display=swap");
+
+:root {
+  --text: #050316;
+  --background: #fbfbfe;
+  --primary: #2c6153;
+  --secondary: #769d93;
+  --accent: #44ab90;
+  --light-bg: #f0f7f5;
+  --pill-radius: 10px;
+}
+ 
+.profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2em;
+    min-height: 300px;
+    padding: 1em 2em;
+}
+
+.profile-picture {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 8em;
+    color: var(--primary);
+}
+
+.profile-info {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--background);
+    align-items: left;
+    justify-content: left;
+    text-align: left;
+    padding: 2em;
+    margin-bottom: 2em;
+
+    width:100%;
+    max-width: 400px;
+    padding: 2em 1.5em;
+    border-radius: 12px;
+    background-color: var(--light-bg);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.profile-info h1 {
+    font-family: 'Playfair Display';
+    font-size: 2em;
+    line-height: 1.5;
+    color: var(--text);
+    margin: 0 0 1em 0;
+}
+
+.profile-info p {
+    font-size: 1.5em;
+    line-height: 1.5;
+    color: var(--text);
+    margin: 0 0 1em 0;
+}
+
+.profile-info a {
+    text-decoration: none;
+    color: #fff;
+    background-color: var(--primary);
+    padding: 0.6em 1.8em;
+    border-radius: 2em;
+    font-size: 0.8rem;
+    font-weight: 600;
+    transition: background-color 0.3s;
+    text-align: center;
+    width: 50%;
+}
+
+.profile-info a:hover {
+    background-color: var(--accent);
+}
+
+.trainer-extra {
+    margin-top: 1.5em;
+    width: 100%;
+}
+
+.trainer-extra h2{
+    font-size: 1.3em;
+    color: var(--primary);
+    margin-bottom: 0.5em;
+}
+
+.trainer-extra p {
+    font-size: 1em;
+    margin-bottom: 1em;
+}
+
+.trainer-classes {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.trainer-classes li {
+    background-color: white;
+    padding: 1em 1em;
+    border-radius: 1em;
+    margin-bottom: 1em;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    line-height: 1.5;
+    font-size: 1em;
+}
+
+@media (min-width: 768px) {
+    
+    .profile {
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 4em;
+        padding: 1em 2em;
+    }
+
+    .profile-picture {
+        font-size: 10em;
+    }
+
+    .profile-info {
+        max-width: 30em;
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .profile-info h1 {
+        font-size: 2.5em;
+    }
+
+    .profile-info p {
+        font-size: 1.2em;
+    }
+
+    .trainer-extra h2 {
+        font-size: 1.5em;
+    }
+
+    .trainer-classes li {
+        font-size: 1em;
+    }
+}
+
+
+
+

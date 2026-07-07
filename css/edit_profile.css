@@ -1,0 +1,118 @@
+:root {
+  --text: #050316;
+  --background: #fbfbfe;
+  --primary: #2c6153;
+  --secondary: #769d93;
+  --accent: #44ab90;
+  --light-bg: #f0f7f5;
+  --pill-radius: 10px;
+}
+
+.edit_profile_container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 300px;
+    padding: 2em;
+}
+
+.edit_profile_card {
+    width: 100%;
+    max-width: 45em;
+    background-color: var(--light-bg);
+    padding: 2.5em;
+    border-radius: 1em;
+    box-shadow: 0 0.5em 1em rgba(0, 0, 0, 0.1);
+}
+
+.edit_profile_card h1 {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2em;
+}
+
+.edit_profile_form {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.edit_profile_form fieldset {
+    border: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+}
+
+.edit_profile_form label {
+    font-weight: 600;
+    color: var(--text);
+}
+
+.edit_profile_form input,
+.edit_profile_form textarea {
+    width: 100%;
+    padding: 1em;
+    border: 0.1em solid var(--secondary);
+    border-radius: 0.5em;
+    background-color: var(--background);
+    color: var(--text);
+    box-sizing: border-box;
+}
+
+.edit_profile_form textarea {
+    resize: vertical;
+    min-height: 8em;
+}
+
+.edit_profile_form input:focus,
+.edit_profile_form textarea:focus {
+    outline: none;
+    border-color:  var(--accent);
+    box-shadow: 0 0 0 0.5em rgba(68, 171, 144, 0.2);
+}
+
+.save_profile {
+    width: 50%;
+    margin: 1em auto 0 auto;
+    padding: 1em;
+    border: none;
+    border-radius: 1em;
+    background-color: var(--accent);
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s, border-radius 0.3s;
+}
+
+.save_profile:hover {
+    background-color: var(--primary);
+    border-radius: 0.3s;
+}
+
+@media (max-width: 48em) {
+
+    .edit-profile-container {
+
+        padding: 1em;
+    }
+
+    .edit-profile-card {
+
+        padding: 1.5em;
+    }
+
+    .profile-preview img {
+
+        width: 8em;
+        height: 8em;
+    }
+
+    .save-profile-btn {
+
+        width: 100%;
+    }
+}

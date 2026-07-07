@@ -1,0 +1,587 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@600&display=swap");
+
+:root {
+    --text: #050316;
+    --background: #fbfbfe;
+    --primary: #2c6153;
+    --secondary: #769d93;
+    --accent: #44ab90;
+    --light-bg: #f0f7f5;
+    --pill-radius: 10px;
+}
+
+.classes-body {
+    width: 100%;
+    padding: 1.5em 1em;
+    background-color: var(--background);
+}
+
+section {
+    margin-bottom: 3em;
+}
+
+.section_title {
+    align-items: center;
+    text-align: center;
+
+}
+
+.section_title h1 {
+    font-family: "Playfair Display", serif;
+    font-size: 2.5em;
+    color: var(--primary);
+    margin: 1em 0 0.3em;
+}
+
+.section_title p {
+    font-size: 1rem;
+    color: var(--secondary);
+    margin: 0;
+    font-weight: 500;
+}
+
+.filters {
+    text-align: center;
+    margin-bottom: 2em;
+}
+
+.filters form {
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1em;
+}
+
+.filters label {
+    font-weight: 600;
+    color: var(--primary);
+    font-size: 0.9em;
+}
+
+.filters select {
+    font-family: inherit;
+    font-size: 0.9em;
+    padding: 0.6em;
+    border-radius: 8px;
+    border: 1px solid var(--secondary);
+    color: var(--primary);
+    background-color: var(--background);
+    width: 100%;
+    max-width: 250px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.filters input[type="submit"] {
+    font-family: inherit;
+    font-size: 0.9em;
+    padding: 0.6em;
+    border-radius: 8px;
+    border: 1px solid var(--secondary);
+    color: white;
+    font-weight: 600;
+    background-color: var(--primary);
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s;
+}
+
+.filters input[type="submit"]:hover {
+    background-color: var(--accent);
+}
+
+.filters input[type="submit"]:active {
+}
+
+.schedule-container {
+    width: 100%;
+    padding: 2em;
+    margin: 0 auto;
+    overflow-x: visible;
+    margin-bottom: 1.5em;
+}
+
+.schedule-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(44, 97, 83, 0.1);
+    font-size: 0.7rem;
+}
+
+.schedule-table thead tr:first-child th {
+    background-color: var(--primary);
+    color: #fff;
+    font-family: "Playfair Display", serif;
+    font-size: 0.9rem;
+    border: none;
+    padding: 0.6em;
+}
+
+.schedule-table th, 
+.schedule-table td {
+    border: 1px solid #e0eeeb;
+    padding: 0.4em 0.2em;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.week-day {
+    background-color: var(--light-bg);
+    color: var(--primary);
+    font-weight: 600;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    padding: 0.5em 0.1em;
+}
+
+.current-day {
+    background-color: #f0b609;
+    color: white;
+}
+
+.time-cell {
+    font-weight: 600;
+    font-size: 0.6rem;
+    color: var(--secondary);
+    white-space: nowrap;
+    background-color: var(--light-bg);
+    padding: 0.3em 0.2em;
+}
+
+.class-pill {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 0.3em 0.2em;
+    width: 100%;
+    max-width: 3em;
+    border-radius: 4px;
+    background-color: var(--primary);
+    color: white;
+    font-size: 0.6rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    transition: all 0.2s;
+}
+
+.class-pill:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.class-pill h3 {
+    margin: 0 0 0.1em;
+    font-size: 0.8em;
+    font-weight: 700;
+    color: white;
+}
+
+.class-pill p {
+    margin: 0;
+    font-size: 0.2rem;
+    opacity: 0.8;
+}
+
+.lunch-cell {
+    background-color: #fdf8ec;
+    color: #b08a2e;
+    font-weight: 500;
+    font-style: italic;
+    font-size: 0.7rem;
+    padding: 0.8em 0.3em;
+}
+
+.legend {
+    background-color: white;
+    padding: 1em 0.8em;
+    width: 60%;
+    margin: 2em auto;
+    border-radius: 4px;
+    box-shadow: 0 2px 6px rgba(44, 97, 83, 0.1);
+    padding-bottom: 2em;
+}
+
+.legend h2 {
+    font-family: "Playfair Display", serif;
+    color: var(--primary);
+    text-align: center;
+    margin: 0 0 0.8em;
+    font-size: 1.1rem;
+}
+
+.legend-items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5em;
+    justify-content: center;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 0.3em;
+    font-size: 0.7em;
+    color: var(--text);
+}
+
+.legend .class-pill {
+    width: auto;
+    max-width: none;
+    padding: 0.25em 0.6em;
+    font-size: 0.7em;
+}
+
+.legend .class-pill h3,
+.legend .class-pill p {
+    display: none;
+}
+
+.equipment-section {
+    background: white;
+    border-radius: 8px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+ 
+.equipment-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+ 
+.equipment-card {
+    background: #f9f9f9;
+    border-radius: 6px;
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    transition: background 0.2s;
+}
+ 
+.equipment-card:hover {
+    background: #f0f0f0;
+}
+ 
+.equipment-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    background: var(--accent);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    flex-shrink: 0;
+}
+ 
+.equipment-details {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+ 
+.equipment-details h4 {
+    margin: 0;
+    font-size: 1rem;
+    color: #333;
+}
+ 
+.equipment-type {
+    font-size: 0.8rem;
+    color: #666;
+}
+ 
+.equipment-status {
+    text-align: right;
+}
+ 
+.availability-indicator {
+    display: flex;
+    align-items: baseline;
+    gap: 0.3rem;
+    font-size: 0.9rem;
+}
+ 
+.availability-indicator strong {
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+ 
+.availability-indicator.high strong {
+    color: #2e7d32;
+}
+ 
+.availability-indicator.medium strong {
+    color: #f57c00;
+}
+ 
+.availability-indicator.low strong {
+    color: #c62828;
+}
+ 
+.availability-indicator span {
+    color: #666;
+}
+ 
+.status-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    white-space: nowrap;
+}
+ 
+.status-label.maintenance {
+    background: #fff3e0;
+    color: #f57c00;
+}
+ 
+.status-label.unavailable {
+    background: #ffebee;
+    color: #c62828;
+}
+
+.trainer-link {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 600;
+
+    transition:
+        color 0.3s ease,
+        text-decoration 0.3s ease;
+}
+
+.trainer-link:hover {
+    color: var(--accent);
+    text-decoration: underline;
+}
+
+@media (min-width: 768px) {
+    .classes-body {
+        padding: 2em 1.5em;
+    }
+
+    .section-title h1 {
+        font-size: 3rem;
+    }
+
+    .section-title p {
+        font-size: 1.2rem;
+    }
+
+    .filters form {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .schedule-table th,
+    .schedule-table td {
+        padding: 1em 0.8em;
+    }
+
+    .schedule-table thead tr:first-child th {
+        font-size: 1.2rem;
+        padding: 1.2em;
+    }
+
+    .week-day {
+        font-size: 0.8em;
+    }
+
+    .time-cell {
+        font-size: 0.8em;
+    }
+
+    .class-pill {
+        width: 7em;
+        max-width: none;
+        padding: 0.5em;
+        font-size: 0.75em;
+        border-radius: 8px;
+    }
+
+    .class-pill h3 {
+        font-size: 1.1em;
+    }
+
+    .legend {
+        padding: 2em 1.5em;
+    }
+
+    .legend h2 {
+        font-size: 1.5rem;
+    }
+
+    .legend-items {
+        gap: 1.2em;
+    }
+
+    .legend-item {
+        font-size: 0.8em;
+    }
+    
+    .equipment-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+}
+
+@media (min-width: 1200px) {
+    .classes-body {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 3em 2em;
+    }
+
+    .section-title h1 {
+        font-size: 4rem;
+    }
+
+    .schedule-table th,
+    .schedule-table td {
+        padding: 1.2em 1em;
+    }
+    .class-pill {
+        width: 8em;
+        padding: 0.6em;
+        font-size: 0.8em;
+    }
+
+    .legend {
+        max-width: 800px;
+        margin: 0 auto;
+    }
+
+}
+
+
+/* ===== Reviews & Waitlist ===== */
+
+/* star rating display */
+.stars {
+    color: #f5a623;
+    letter-spacing: 1px;
+}
+
+.session-info .rating {
+    display: flex;
+    align-items: center;
+    gap: 0.4em;
+    font-size: 0.85em;
+    color: var(--text);
+}
+
+/* waitlist queue position + buttons */
+.waitlist-position {
+    font-weight: 600;
+    color: var(--primary);
+}
+
+.btn-enroll {
+    width: 100%;
+    padding: 0.6em;
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.95em;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: inherit;
+    transition: background-color 0.2s ease;
+}
+
+.btn-enroll:hover {
+    background-color: var(--accent);
+}
+
+.btn-enroll.btn-waitlist {
+    background-color: var(--secondary);
+}
+
+.btn-enroll.btn-waitlist:hover {
+    background-color: var(--primary);
+}
+
+.btn-enroll.btn-cancel {
+    background-color: #c0584f;
+}
+
+.btn-enroll.btn-cancel:hover {
+    background-color: #a04040;
+}
+
+/* reviewable classes (rate your classes) */
+.reviewable-list,
+.reviews-list {
+    display: grid;
+    gap: 1em;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+}
+
+.review-card,
+.review-class-group {
+    background: var(--background);
+    border: 1px solid var(--secondary);
+    border-radius: 10px;
+    padding: 1em;
+}
+
+.review-card-header,
+.review-item-header {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+    margin-bottom: 0.6em;
+}
+
+.review-form textarea {
+    width: 100%;
+    margin: 0.5em 0;
+}
+
+/* clickable star input - reversed row so hover/checked fills left-to-right */
+.star-input {
+    display: inline-flex;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+    font-size: 1.4em;
+    color: #ccc;
+}
+
+.star-input input {
+    display: none;
+}
+
+.star-input label {
+    cursor: pointer;
+}
+
+.star-input label:hover,
+.star-input label:hover ~ label,
+.star-input input:checked ~ label {
+    color: #f5a623;
+}
+
+.review-item {
+    border-top: 1px solid #eee;
+    padding: 0.6em 0;
+}
+
+.review-item p {
+    margin: 0.3em 0;
+}
+
+.review-date {
+    color: #999;
+}

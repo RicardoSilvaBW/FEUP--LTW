@@ -1,0 +1,11 @@
+Your selected colors:
+
+    Text: #050316 - rgb(5, 3, 22) - hsl(246, 76%, 5%)
+    Background: #fbfbfe - rgb(251, 251, 254) - hsl(240, 60%, 99%)
+    Primary: #2c6153 - rgb(44, 97, 83) - hsl(164, 38%, 28%)
+    Secondary: #769d93 - rgb(118, 157, 147) - hsl(165, 17%, 54%)
+    Accent: #44ab90 - rgb(68, 171, 144) - hsl(164, 43%, 47%)
+
+Realtime Colors link for selected colors: https://www.realtimecolors.com/?colors=050316-fbfbfe-2c6153-769d93-44ab90&fonts=Inter-Inter
+
+Thanks for using RealtimeColors.com!
